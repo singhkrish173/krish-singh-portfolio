@@ -1,2 +1,2 @@
-# krish-singh-portfolio
+# krish singh-portfolio
 My personal portfolio website
