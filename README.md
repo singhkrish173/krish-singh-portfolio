@@ -84,7 +84,7 @@ https://singhkrish173.github.io/krish-singh-portfolio/
 
 - Email: ks6985200@gmail.com
 - GitHub: [singhkrish173](https://github.com/singhkrish173)
-- LinkedIn: [Add LinkedIn Profile URL]
+- LinkedIn: https://www.linkedin.com/in/krish-singh-81a7a12b1/
 
 ---
 
