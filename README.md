@@ -1,4 +1,4 @@
-# 🚀Krish Singh- Personal Portfolio
+# Krish Singh- Personal Portfolio
 
 A modern, responsive personal portfolio website designed to showcase my work, technical interests, projects, and professional journey.
 
